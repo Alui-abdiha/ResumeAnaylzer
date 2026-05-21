@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+server/node_modules/
+vite-project/node_modules/
+
+# Environment files
+.env
+server/.env
+vite-project/.env
+
+# Build outputs
+dist/
+server/dist/
+vite-project/dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
